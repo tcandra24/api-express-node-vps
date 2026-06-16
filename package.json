@@ -1,0 +1,15 @@
+{
+  "name": "server-info",
+  "version": "1.0.0",
+  "description": "Express API providing system info with simple token auth",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Tito & Cleon",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.19.2"
+  }
+}
